@@ -11,7 +11,7 @@ heroImage: '../../assets/everything-is-tuberculosis.jpg'
 
 📚 [View *Everything Is Tuberculosis* on Goodreads](https://www.goodreads.com/en/book/show/220341389-everything-is-tuberculosis)
 
-*Everything Is Tuberculosis* is, in my estimation, a nearly perfect book. It is also the one that showed me which genre I most enjoy: non-fiction that is rigorous in its science yet never loses sight of the people the science is meant to serve. Green manages to hold both registers at once, and the result moved me through the full range of feeling. I cried, I laughed, I was frustrated, and by the end I was hopeful.
+*Everything Is Tuberculosis* is, in my estimation, the perfect book. It is also the one that showed me which genre I most enjoy: non-fiction that is rigorous in its science yet never loses sight of the people the science is meant to serve. John Green, the author, manages to hold both registers at once, and the result moved me through the full range of feelings. I cried, I laughed, I was frustrated, and by the end I was hopeful.
 
 The book's central argument is that tuberculosis is not, at bottom, a scientific problem. It is a social, economic and political one. We already possess a cure, and yet the disease persists, because the policies that govern access, funding and priorities do not permit us to defeat it. It is a quietly devastating thesis, and one that reframes how we ought to think about any problem we assume is waiting on a breakthrough when the breakthrough may already be behind us.
 

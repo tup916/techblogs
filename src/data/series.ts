@@ -40,6 +40,12 @@ export const SERIES: Record<string, Series> = {
 		'Building a retrieval-augmented generation app from scratch, and everything I learn along the way.',
 		'project',
 	),
+	ruse: make(
+		'Building Ruse️: a Chrome Extension',
+		'♻️',
+		'Building a Chrome Extension to encourage buying second hand by automating your search',
+		'project'
+	),
 	'pr-reviews': make(
 		'PR Review Practices',
 		'🔍',
@@ -56,10 +62,8 @@ export const SERIES: Record<string, Series> = {
 
 // Books I'm reading right now. They show (without a link) at the top of the reading list.
 // Once I've written the review, remove the entry here and add a post to the reading series.
-export const CURRENTLY_READING: { title: string; author: string; technical: boolean }[] = [
-	{
-		title: 'Staff Engineer: Leadership Beyond the Management Track',
-		author: 'Will Larson',
-		technical: true,
-	},
-];
+export const CURRENTLY_READING: { title: string; author: string; technical: boolean }[] = [{
+	title: 'Right Thing, Right Now',
+	author: 'Ryan Holiday',
+	technical: false
+}];
